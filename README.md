@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Tobi 👋
 
-<!--
-**tvbronswijk/tvbronswijk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer from the Netherlands 🇳🇱
 
-Here are some ideas to get you started:
+I enjoy building practical software, exploring game development, and solving programming challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm into 🚀
+
+* C#/.NET projects
+* Game development experiments
+* Clean, maintainable software
+
+## Featured projects 🛠️
+
+* [AOC.NET](https://github.com/tvbronswijk/AOC.NET) — Advent of Code .NET solutions.
+* [Love2DRL](https://github.com/tvbronswijk/Love2DRL) — A Löve2D roguelike built for learning.
+* [love-console](https://github.com/tvbronswijk/love-console) — A console library for Löve2D.
+
+## Tech I work with 💻
+
+C# · .NET · Love2D · C++
+
+## Links 🌐
+
+* Website: https://www.tvbronswijk.nl
+* X/Twitter: https://twitter.com/tvbronswijk
